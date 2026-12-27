@@ -6,6 +6,12 @@ Hi, I'm Joseph. I am an Information Security graduate specializing in Cybersecur
 
 ## 🛠️ Core Practical Technical Labs
 
+### 1. [Active Directory access cleanup after a simulated company merger (home lab)](https://github.com/jahmedotori/ad-merger-access-cleanup)
+*   **Core Focus:** Finding and fixing risky access after two fictional companies merged, including active leavers, hidden admin rights and conflicting access..
+*   **Environment:** Environment: Windows Server 2019, Active Directory, PowerShell and ADAudit Plus, with 5,000 fictional employee accounts..
+*   **Outcome:** Fixed all 366 planted access risks, removed hidden domain admin rights from 12 people, and kept all 4,880 active employees enabled. Added and tested a critical alert for privileged group changes.
+
+
 ### 1. [Network Infrastructure Reconnaissance & Vulnerability Assessment](https://github.com/jahmedotori/network-vulnerability-assessment)
 *   **Core Focus:** Network mapping, CVE analysis, and server security hardening.
 *   **Environment:** Kali Linux executing advanced Nmap arrays (`-sS`, `-Pn`, `-n`) against a minimized Ubuntu target.
